@@ -1,0 +1,14 @@
+name: Nuke
+version: '${version}'
+main: fi.alavesa.nuke.NukePlugin
+api-version: '26.3'
+description: Cinematic explosion cloud (shader-driven item display, vanilla clients, Paper 26.3 only)
+commands:
+  nuke:
+    description: Detonate the cinematic explosion
+    usage: /nuke [x y z [world]]
+    permission: nuke.use
+permissions:
+  nuke.use:
+    description: Use /nuke
+    default: op

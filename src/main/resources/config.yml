@@ -1,0 +1,24 @@
+# The resource pack is MANDATORY. The plugin refuses to enable without a URL and a SHA-1.
+# Build the pack with tools/build_pack.sh, host dist/nuke-pack.zip somewhere reachable, paste the URL and the printed SHA-1.
+resource-pack:
+  url: ""
+  sha1: ""
+  prompt: "The explosion effect needs this resource pack."
+
+effect:
+  # ticks between /nuke and the animation's t=0, so clients whose clock is slightly behind do not miss the start
+  start-lead-ticks: 3
+  # Display#setViewRange: multiplies the client's 64-block entity render distance (8 = 512 blocks)
+  view-range: 8.0
+  # the display is removed this many ticks after t=0 (4.5 s effect + 0.6 s fade-out = 102 ticks)
+  lifetime-ticks: 104
+  # /nuke without coordinates: how far to look for the targeted block
+  target-range: 512
+
+shake:
+  enabled: true
+  # players within this many blocks of the explosion get the screen shake at t = 2.25 s
+  radius: 400
+  # distance (blocks) under which the strong / medium gain is used; beyond medium the light gain is used
+  strong-within: 120
+  medium-within: 240
